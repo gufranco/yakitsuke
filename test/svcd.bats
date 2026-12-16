@@ -30,10 +30,12 @@ teardown() {
 }
 
 stream_line_is() {
-  local found
-  found="$("${YAKITSUKE_TEST_FFMPEG%/ffmpeg}/ffprobe" -v error -show_entries stream=codec_name,width,height,display_aspect_ratio \
+  local probe="${YAKITSUKE_TEST_FFMPEG%/ffmpeg}/ffprobe" video audio
+  video="$("${probe}" -v error -select_streams v -show_entries stream=codec_name,width,height,display_aspect_ratio \
     -of csv=p=0 "$1")"
-  [[ "${found//$'\n'/ }" == "$2" ]]
+  audio="$("${probe}" -v error -select_streams a -show_entries stream=codec_name \
+    -of csv=p=0 "$1")"
+  [[ "${video}, ${audio}" == "$2" ]]
 }
 
 image_is_svcd() {
