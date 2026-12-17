@@ -35,7 +35,7 @@ stream_line_is() {
     -of csv=p=0 "$1")"
   audio="$("${probe}" -v error -select_streams a -show_entries stream=codec_name \
     -of csv=p=0 "$1")"
-  [[ "${video}, ${audio}" == "$2" ]]
+  [[ "${video%,}, ${audio}" == "$2" ]]
 }
 
 image_is_svcd() {
