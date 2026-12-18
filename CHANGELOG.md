@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.2](https://github.com/gufranco/yakitsuke/compare/v1.7.1...v1.7.2) (2026-12-18)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([0ab127d](https://github.com/gufranco/yakitsuke/commit/0ab127d05233a2809db90a9fe0bc20d47799ecba))
+* **test:** drop the comma ffprobe 8 appends ([ff0bd44](https://github.com/gufranco/yakitsuke/commit/ff0bd44ddad0f0c2893bae4b0ecb7a3a88424721))
+* **test:** read stream lines one stream at a time ([152c1f8](https://github.com/gufranco/yakitsuke/commit/152c1f8ee33ce8ce51d609be1caf9c7a799804a3))
+
 ## [1.7.1](https://github.com/gufranco/yakitsuke/compare/v1.7.0...v1.7.1) (2026-11-11)
 
 
